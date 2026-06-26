@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LA SÉPTIMA</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="crest">7</div>
+    <div class="eyebrow">Panel de Proyectos · Lógica de Programación</div>
+    <h1>LA SÉPTIMA</h1>
+    <p class="subtitle">Una colección de soluciones a problemas reales: organización de horarios, control de inventario, agendas y seguimiento, resueltas con lógica simple y diseño claro.</p>
+  </header>
+
+  <!-- ===== FILTROS ===== -->
+  <div class="toolbar" role="toolbar" aria-label="Filtrar proyectos">
+    <button class="chip active" data-filter="all">Todos los proyectos</button>
+    <button class="chip" data-filter="organizacion">Organización</button>
+    <button class="chip" data-filter="inventario">Inventario</button>
+    <button class="chip" data-filter="agenda">Agenda</button>
+  </div>
+
+  <!-- ===== GRID DE PROYECTOS ===== -->
+  <div class="grid" id="grid">
+
+    <!-- Proyecto 1 — Compañero -->
+    <div class="card" data-tags="organizacion" data-link="3_hoja_ruta_perros.html">
+      <div class="thumb">
+        <span class="badge">Logística</span>
+        <img src="./img/hoja_de_ruta.png" alt="Hoja de Ruta Paseador">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Servicios · Recorridos</div>
+        <h3 class="card-title">Hoja de Ruta — Paseador de Perros</h3>
+        <p class="card-desc">Organiza el recorrido diario por turnos (mañana, mediodía y tarde), mostrando qué perro se recoge en cada parada. Incluye checkboxes para marcar paradas completadas y una barra de progreso del recorrido.</p>
+        <div class="card-foot">
+          <div class="stack"><span>Turnos</span><span>Checklist</span><span>Progreso</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 2 — Compañero -->
+    <div class="card" data-tags="inventario" data-link="2_inventario_prendas.html">
+      <div class="thumb">
+        <span class="badge">Retail</span>
+        <img src="./img/inventario.png" alt="Inventario de Prendas">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Tienda de Ropa · Inventario</div>
+        <h3 class="card-title">Clasificación de Prendas</h3>
+        <p class="card-desc">Clasifica el inventario por talle, color y stock para detectar qué productos faltan reponer. Filtros por estado (a reponer, OK, repuestas) y checkbox para marcar mercadería ya reabastecida, con estadísticas en vivo.</p>
+        <div class="card-foot">
+          <div class="stack"><span>Filtros</span><span>Stock</span><span>Estados</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 3 — Compañero -->
+    <div class="card" data-tags="organizacion agenda" data-link="1_horarios_examenes.html">
+      <div class="thumb">
+        <span class="badge">Educación</span>
+        <img src="./img/horarioexamen.png" alt="Horarios de Exámenes">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Escuela de Idiomas · Exámenes</div>
+        <h3 class="card-title">Horarios de Exámenes Finales</h3>
+        <p class="card-desc">Tablero de disponibilidad de aulas por horario, con filtro por aula y selección con un click para reservar y asignar un curso. Cada asignación queda registrada y el horario pasa automáticamente a "Ocupado".</p>
+        <div class="card-foot">
+          <div class="stack"><span>Aulas</span><span>Reservas</span><span>Filtros</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 4 — Franco -->
+    <div class="card" data-tags="agenda" data-link="situacion3/index.html">
+      <div class="thumb">
+        <span class="badge">Educación</span>
+        <img src="./img/musicales.png" alt="Piano Studio">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">Piano Studio · Seguimiento de Alumnos</div>
+        <h3 class="card-title">Piezas Musicales por Alumno</h3>
+        <p class="card-desc">Panel para registrar alumnos y las piezas que están aprendiendo, con nivel, compositor y estado de progreso. Barra de avance general por alumno, con acciones de notas y seguimiento individual por pieza.</p>
+        <div class="card-foot">
+          <div class="stack"><span>Alumnos</span><span>Progreso</span><span>Repertorio</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 5 — Franco -->
+    <div class="card" data-tags="inventario" data-link="situacion2/index.html">
+      <div class="thumb">
+        <span class="badge">Deportes</span>
+        <img src="./img/stock_pelotas.png" alt="Stock de Pelotas">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">StockDeportivo · Control de Inventario</div>
+        <h3 class="card-title">Stock de Pelotas Deportivas</h3>
+        <p class="card-desc">Inventario de pelotas por marca y modelo con indicador de stock crítico. Registra entradas y salidas con motivo, mantiene historial completo de movimientos y actualiza el total del depósito en tiempo real.</p>
+        <div class="card-foot">
+          <div class="stack"><span>Entradas</span><span>Salidas</span><span>Historial</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proyecto 6 — Franco -->
+    <div class="card" data-tags="agenda" data-link="situacion1/index.html">
+      <div class="thumb">
+        <span class="badge">Salud</span>
+        <img src="./img/clinica_dental.png" alt="Clínica Dental">
+      </div>
+      <div class="card-body">
+        <div class="card-tag">DentalCitas · Agenda Diaria</div>
+        <h3 class="card-title">Agenda de Turnos — Clínica Dental</h3>
+        <p class="card-desc">Agenda diaria por profesional con bloques de 30 minutos. Valida superposición de turnos automáticamente, muestra disponibilidad visual en grilla y registra paciente, motivo y horario en un panel lateral limpio.</p>
+        <div class="card-foot">
+          <div class="stack"><span>Turnos</span><span>Profesionales</span><span>Disponibilidad</span></div>
+          <span class="view">Ver proyecto →</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== SECCIÓN NOSOTROS ===== -->
+  <section class="team-section" id="nosotros">
+    <div class="team-header">
+      <div class="eyebrow">Detrás del proyecto</div>
+      <h2 class="team-title">Nosotros</h2>
+      <p class="team-sub">Estudiantes de programación. Cada proyecto de esta colección nació de un problema real y fue resuelto con código propio, desde el análisis hasta el diseño final.</p>
+    </div>
+
+    <div class="team-grid">
+
+      <!-- Franco Ambros -->
+      <div class="team-card">
+        <div class="team-card-inner">
+          <div class="member-avatar">
+            <span class="avatar-initials">FA</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="member-info">
+            <div class="member-role">Desarrollador · Lógica de Programación</div>
+            <h3 class="member-name">Franco Ambros</h3>
+            <p class="member-bio">
+              Estudiante de programación con foco en resolver problemas concretos a través del código. En este TP desarrolló los tres módulos del área de salud, educación y deporte: agenda médica, stock deportivo y seguimiento de alumnos de piano.
+            </p>
+            <div class="member-projects">
+              <span class="mp-label">Proyectos en esta colección</span>
+              <div class="mp-tags">
+                <span>DentalCitas</span>
+                <span>StockDeportivo</span>
+                <span>Piano Studio</span>
+              </div>
+            </div>
+            <a class="member-cta" href="portafolio/index.html" target="_blank">
+              <span>Ver portafolio</span>
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Camilo Aguirre — placeholder -->
+      <div class="team-card ">
+        <div class="team-card-inner">
+          <div class="member-avatar ">
+            <span class="avatar-initials">CA</span>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="member-info">
+            <div class="member-role">Desarrollador · Lógica de Programación</div>
+            <h3 class="member-name">Camilo Aguirre</h3>
+            <p class="member-bio">
+              Responsable de los tres proyectos del área de logística, retail y educación: la hoja de ruta del paseador, el inventario de prendas y el tablero de reserva de aulas para exámenes finales.
+            </p>
+            <div class="member-projects">
+              <span class="mp-label">Proyectos en esta colección</span>
+              <div class="mp-tags">
+                <span>Hoja de Ruta</span>
+                <span>Clasificación de Prendas</span>
+                <span>Horarios de Exámenes</span>
+              </div>
+            </div>
+            <a class="member-cta" href="portafolio2/portfolio_camilo_aguirre (1).html" target="_blank">
+              <span>Ver portafolio</span>
+              <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <span class="gold-text">LA SÉPTIMA</span> — Panel de proyectos de lógica de programación &nbsp;·&nbsp; Franco Ambros &amp; Camilo Aguirre
+  </footer>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
